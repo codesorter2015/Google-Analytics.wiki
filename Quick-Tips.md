@@ -17,3 +17,12 @@
       - Data filtering
       - Custom segments
       - Visualizations 
+5. Custom Segments
+   - The most important feature when analyzing with GA. You need to know what segments are, first of all but also how to then build segments.
+   - Always segment will have data, it doesn't really make sense if you just look at it at an aggregate. So you need to be able to use this tool very effectively. This is definitely one of the concepts you need to master with in GA.
+6. Regular Expressions
+   - It gives you another tool set that makes it far easier to filter and segment data, If you look at the available filter options of this. 
+   - When you're doing any kind of configuration so if I think about goal configuration, regex is super important to know in order to include or execute any kind of data with in your GA account.
+7. Custom Reports
+   -  Once you start building a custom report from scratch, you might find the knowledge about your metrics   
+
