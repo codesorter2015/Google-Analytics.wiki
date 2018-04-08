@@ -24,5 +24,11 @@
    - It gives you another tool set that makes it far easier to filter and segment data, If you look at the available filter options of this. 
    - When you're doing any kind of configuration so if I think about goal configuration, regex is super important to know in order to include or execute any kind of data with in your GA account.
 7. Custom Reports
-   -  Once you start building a custom report from scratch, you might find the knowledge about your metrics   
+   - Once you start building a custom report from scratch, you might find the knowledge about your metrics and dimension is very useful.
+8. Customization
+   - On the measurement side, there is a whole lot of customization, how you send in data but then also on the configuration side of GA.
+9. Correlation
+   - You want to correlate probably your data with other data sets that are not even in GA itself. So you need to get that data out of GA and that's where the reporting API comes in. 
+   - The reporting API is the file host to getting the data out of GA into a Google Sheets or into BigQuery or to into a dash boarding software like Google Data Studio. 
+   - If you're not familiar with the reporting API, definitely will check out the query explorer which let you see all the data, it will make it so much easier if you already know what data is available in the background and definitely something to master within GA.           
 
