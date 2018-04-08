@@ -31,4 +31,5 @@
    - You want to correlate probably your data with other data sets that are not even in GA itself. So you need to get that data out of GA and that's where the reporting API comes in. 
    - The reporting API is the file host to getting the data out of GA into a Google Sheets or into BigQuery or to into a dash boarding software like Google Data Studio. 
    - If you're not familiar with the reporting API, definitely will check out the query explorer which let you see all the data, it will make it so much easier if you already know what data is available in the background and definitely something to master within GA.           
-
+10. Taking Action
+   - Analytics data only gets useful once you take action on it, Once it changes something in the organization or it changes the behavior of the people who use the data.  
