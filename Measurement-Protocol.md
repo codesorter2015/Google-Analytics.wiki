@@ -6,5 +6,7 @@ For Instance, let's say we want to collect data from a Kiosk, that will track wh
  ![Kiosk](https://github.com/codesorter2015/Google-Analytics/blob/master/MP.png)  
 
 Notice there is a parameters in the hits that contains 
+
 sr - screen resolution
+
 tid - tracking id
